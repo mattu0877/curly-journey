@@ -1,0 +1,76 @@
+10:00:01 [INFO] Using mbed TLS based native cipher.
+10:00:01 [INFO] Using zlib based native compressor.
+10:00:01 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.5-SNAPSHOT:d5aa9f3:2042
+10:00:01 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+10:00:01 [INFO] Epoll is working, utilising it!
+10:00:01 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+10:00:01 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+10:00:01 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+10:00:01 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+10:00:01 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+10:00:01 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+10:00:01 [INFO] Attempting to update plugin from null to ModuleVersion(build=2042, git=d5aa9f3)
+10:00:01 [INFO] Attempting to Jenkins download module cmd_alert v2042
+10:00:03 [INFO] Download complete
+10:00:03 [INFO] Attempting to update plugin from null to ModuleVersion(build=2042, git=d5aa9f3)
+10:00:03 [INFO] Attempting to Jenkins download module cmd_find v2042
+10:00:03 [INFO] Download complete
+10:00:03 [INFO] Attempting to update plugin from null to ModuleVersion(build=2042, git=d5aa9f3)
+10:00:03 [INFO] Attempting to Jenkins download module cmd_list v2042
+10:00:04 [INFO] Download complete
+10:00:04 [INFO] Attempting to update plugin from null to ModuleVersion(build=2042, git=d5aa9f3)
+10:00:04 [INFO] Attempting to Jenkins download module cmd_send v2042
+10:00:05 [INFO] Download complete
+10:00:05 [INFO] Attempting to update plugin from null to ModuleVersion(build=2042, git=d5aa9f3)
+10:00:05 [INFO] Attempting to Jenkins download module cmd_server v2042
+10:00:06 [INFO] Download complete
+10:00:06 [INFO] Attempting to update plugin from null to ModuleVersion(build=2042, git=d5aa9f3)
+10:00:06 [INFO] Attempting to Jenkins download module reconnect_yaml v2042
+10:00:06 [INFO] Download complete
+10:00:07 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [WARNING] Forced host server pvp is not defined
+10:00:07 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:00:07 [INFO] Listening on /0.0.0.0:25577
+10:10:28 [INFO] §cCommand not found
+10:10:34 [INFO] Closing listener [id: 0xc0a0f21d, L:/[0:0:0:0:0:0:0:0]:25577]
+10:10:34 [INFO] Closing pending connections
+10:10:34 [INFO] Disconnecting 0 connections
+10:10:35 [INFO] Saving reconnect locations
+10:10:35 [INFO] Disabling plugins
+10:10:35 [INFO] Closing IO threads
+10:11:36 [INFO] Using mbed TLS based native cipher.
+10:11:36 [INFO] Using zlib based native compressor.
+10:11:36 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.5-SNAPSHOT:d5aa9f3:2042
+10:11:36 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+10:11:36 [INFO] Epoll is working, utilising it!
+10:11:36 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+10:11:36 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+10:11:36 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+10:11:36 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+10:11:36 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+10:11:36 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+10:11:36 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [WARNING] Forced host server pvp is not defined
+10:11:36 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:d5aa9f3:2042 by SpigotMC
+10:11:36 [WARNING] Could not bind to host /0.0.0.0:25565
+io.netty.channel.unix.Errors$NativeIoException: bind(..) failed with error(-98): Address already in use
